@@ -1,0 +1,6 @@
+azure-identity>=1.15.0
+azure-mgmt-costmanagement>=4.0.0
+pandas>=2.1.0
+scipy>=1.11.0
+requests>=2.31.0
+python-dotenv>=1.0.0
